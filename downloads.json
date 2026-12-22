@@ -1,6 +1,6 @@
 {
   "schema": "aalyk.downloads.v1",
-  "generatedAt": "2026-11-20T16:04:43.598Z",
+  "generatedAt": "2026-12-22T18:10:00.000Z",
   "versionName": "1.2.8",
   "buildNumber": 2011,
   "minBuildNumber": 0,
@@ -144,7 +144,7 @@
       "versionName": "1.2.8",
       "buildNumber": 2011,
       "versionCode": 4011,
-      "modifiedAt": "2026-11-20T14:03:53.871Z"
+      "modifiedAt": "2026-12-22T18:10:00.000Z"
     },
     {
       "name": "aalyk-android-armeabi-v7a-v1.2.0.apk",
@@ -270,7 +270,7 @@
       "versionName": "1.2.8",
       "buildNumber": 2011,
       "versionCode": 3011,
-      "modifiedAt": "2026-11-20T14:03:54.235Z"
+      "modifiedAt": "2026-12-22T18:10:00.000Z"
     },
     {
       "name": "aalyk-windows-x64-v1.2.1.exe",
@@ -354,17 +354,17 @@
       "versionName": "1.2.8",
       "buildNumber": 2011,
       "versionCode": 2011,
-      "modifiedAt": "2026-11-20T14:11:23.533Z"
+      "modifiedAt": "2026-12-22T18:10:00.000Z"
     }
   ],
   "releases": [
     {
       "tag": "v1.2.8",
-      "name": "إليك 1.2.8",
+      "name": "إليك 1.02.1 alpha",
       "notes": "تصميم جديد لغرفة الاجتماع: هيدر ثابت للمعلومات، مسرح فيديو يأخذ المساحة كلها، وشريط تحكم دائم بدل تمرير الشاشة.\nبلاطات الفيديو الحقيقية مع تثبيت ومشاركة شاشة ومؤشرات المتحدث وجودة الاتصال من LiveKit — بدون مشاركين أو تفاعلات وهمية.\nشاشة دخول قبل الانضمام بمعاينة الكاميرا من نفس اتصال البث، مع حالة اتصال ورسائل خطأ واضحة داخل الشاشة.\nلوحات المشاركين وطابور الإيد والشات تتكيف مع الجوال والشاشات الكبيرة، مع دعم RTL كامل وأرقام عربية.\nإنهاء الجلسة للجميع بتأكيد، وتحسين عرض حالات إعادة الاتصال والصلاحيات داخل الغرفة.",
       "versionName": "1.2.8",
       "buildNumber": 2011,
-      "publishedAt": "2026-11-20T14:03:53.871Z",
+      "publishedAt": "2026-12-22T18:10:00.000Z",
       "files": [
         {
           "name": "aalyk-android-arm64-v8a-v1.2.8.apk",
@@ -378,7 +378,7 @@
           "versionName": "1.2.8",
           "buildNumber": 2011,
           "versionCode": 4011,
-          "modifiedAt": "2026-11-20T14:03:53.871Z"
+          "modifiedAt": "2026-12-22T18:10:00.000Z"
         },
         {
           "name": "aalyk-android-armeabi-v7a-v1.2.8.apk",
@@ -392,7 +392,7 @@
           "versionName": "1.2.8",
           "buildNumber": 2011,
           "versionCode": 3011,
-          "modifiedAt": "2026-11-20T14:03:54.235Z"
+          "modifiedAt": "2026-12-22T18:10:00.000Z"
         },
         {
           "name": "aalyk-windows-x64-v1.2.8.exe",
@@ -406,7 +406,7 @@
           "versionName": "1.2.8",
           "buildNumber": 2011,
           "versionCode": 2011,
-          "modifiedAt": "2026-11-20T14:11:23.533Z"
+          "modifiedAt": "2026-12-22T18:10:00.000Z"
         }
       ]
     },
@@ -808,5 +808,7 @@
         }
       ]
     }
-  ]
+  ],
+  "displayVersion": "1.02.1 alpha",
+  "latestModification": "22-DEC 2026"
 }
