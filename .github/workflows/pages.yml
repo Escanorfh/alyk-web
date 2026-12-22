@@ -26,10 +26,18 @@ jobs:
 
       # الصفحة تُبنى محليًا (site/dist) وتُرفع للفرع كما هي،
       # فمهمة النشر هنا تنسخ الملفات فقط بلا أي خطوة بناء.
+      # نستبعد الحزم الأقدم من v1.2.6 عند رفع Pages لتبقى المساحة أقل من حد 1GB.
       - name: Stage published files
         run: |
           mkdir -p _site
-          rsync -a --exclude='.git' --exclude='.github' --exclude='_site' --exclude='README.md' ./ _site/
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='_site' \
+            --exclude='README.md' \
+            --exclude='downloads/*-v1.1.*' \
+            --exclude='downloads/*-v1.2.[0-5].*' \
+            ./ _site/
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
